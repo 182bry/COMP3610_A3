@@ -34,9 +34,12 @@ The system is divided into three main components:
 
 ## Setup Instructions
 
+**Recommended Python version: Python 3.12**
+
 ### 1. Clone the repository
 ```bash
 git clone <https://github.com/182bry/COMP3610_A3.git>
+cd COMP3610_A3
 ```
 
 ### 2. Create and activate a virtual environment:
@@ -55,7 +58,12 @@ On macOS/Linux:
 source venv/bin/activate
 ```
 
-### 3. Install dependencies:
+### 3. Upgrade pip if needed:
+```bash
+python -m pip install --upgrade pip
+```
+
+### 4. Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
