@@ -1,0 +1,38 @@
+# DATA 
+data/
+output/
+screenshots/
+
+# VECTOR DATABASES
+chroma_db/
+chroma_db_500/
+chroma_db_1000/
+chroma_db_2000/
+
+# PYTHON
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# NOTEBOOK
+.ipynb_checkpoints/
+
+# ENVIRONMENT
+venv/
+.env
+
+# TEST / TEMP FILES
+test_*
+spark_output_*
+*.parquet
+taxi_partitioned_test/
+*.crc
+_SUCCESS
+extracted_text/
+
+# OS FILES
+.DS_Store
+Thumbs.db
+
+
